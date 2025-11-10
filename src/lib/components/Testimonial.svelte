@@ -19,7 +19,7 @@
         {
             avatar: "/images/image3.webp",
             name: "Samuel Tadesse",
-            content: "Staff could smile more, but great tasting food everytime. Parking: Depends which day you visit if parking is paid or freeStaff could smile more, but great tasting food everytime. Parking: Depends which day you visit if parking is paid or free",
+            content: "Staff could smile more, but great tasting food everytime.Parking: Depends which day you visit if parking is paid or freeStaff could smile more, but great tasting food everytime.Parking: Depends which day you visit if parking is paid or free",
             title: "Ethiopian Foodie"
         },
         {

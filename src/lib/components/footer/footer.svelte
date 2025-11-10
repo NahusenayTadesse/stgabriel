@@ -10,8 +10,9 @@
 	<div class="container mx-auto px-4 py-12">
 		<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
 			<!-- Restaurant Info -->
-			<FooterSection title="St. Gabriel Ethiopian Delicatessen">
-				<p class="text-sm text-muted-foreground mb-4">Authentic Ethiopian cuisine in the heart of London, serving traditional dishes with love and heritage.</p>
+			<FooterSection title="">
+				<img src="/Logo.svg" alt="">
+					<p class="text-sm text-muted-foreground mb-4">Authentic Ethiopian cuisine in the heart of London, serving traditional dishes with love and heritage.</p>
 				<div class="space-y-2 text-sm">
 					<div class="flex items-center gap-2">
 						<MapPinIcon class="w-4 h-4 text-primary" />
@@ -44,7 +45,7 @@
 						<span class="text-muted-foreground">13:00 - 21:00</span>
 					</div>
 				</div>
-				<Badge variant="secondary" class="mt-4">Closed on major holidays</Badge>
+				<!-- <Badge variant="secondary" class="mt-4">Closed on major holidays</Badge> -->
 			</FooterSection>
 
 			<!-- Quick Links -->
@@ -62,9 +63,9 @@
 			<FooterSection title="Stay Connected">
 				<p class="text-sm text-muted-foreground mb-4">Follow us for updates on special events and new dishes.</p>
 				<SocialLinks />
-				<div class="mt-6">
+				<!-- <div class="mt-6">
 					<Badge variant="outline" class="w-full justify-center py-2">Ethiopian Cultural Events</Badge>
-				</div>
+				</div> -->
 			</FooterSection>
 		</div>
 
