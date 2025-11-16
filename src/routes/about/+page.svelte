@@ -30,6 +30,9 @@
 
 
 </script>
+ <svelte:head>
+	<title> About Us</title>
+ </svelte:head>
 
 <div class="min-h-screen">
 	<!-- Hero Section -->

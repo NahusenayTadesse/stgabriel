@@ -6,7 +6,7 @@
 </script>
 
 
-<section class="w-full bg-primary text-secondary lg:h-screen h-auto 
+<section class="w-full bg-accent text-secondary lg:h-screen h-auto 
 grid lg:grid-cols-2 grid-cols-1 items-center px-4 py-10 lg:px-32 bg-[url('/images/mobhero.webp')] lg:bg-none bg-cover bg-center">
   <div class="flex flex-col gap-6 w-full">
     <h1 class="font-bold lg:text-secondary text-white lg:text-start text-center">Welcome to St. Gabriel Ethiopian

@@ -9,17 +9,17 @@
 		{
 			icon: MapPinIcon,
 			title: "Address",
-			details: ["123 Ethiopian Way", "Camden, London", "NW1 8AB"],
+			details: ["154 Newington Butts", "Kennington, London", "SE11 4RN"],
 		},
 		{
 			icon: PhoneIcon,
 			title: "Phone",
-			details: ["+44 20 7123 4567", "Available during opening hours"],
+			details: ["+44 20 7587 0199", "Available during opening hours"],
 		},
 		{
 			icon: MailIcon,
 			title: "Email",
-			details: ["info@stgabrielethiopian.co.uk", "We'll respond within 24 hours"],
+			details: ["info@stgabrielcafe.co.uk", "We'll respond within 24 hours"],
 		},
 	];
 
@@ -29,6 +29,9 @@
 		{ day: "Sunday", hours: "1:00 PM - 9:00 PM" },
 	];
 </script>
+<svelte:head>
+	<title>Contact Us</title>
+</svelte:head>
 
 <div class="min-h-screen">
 	<!-- Hero Section -->
@@ -100,18 +103,19 @@
 					</CardHeader>
 					<CardContent>
 						<div class="bg-muted rounded-lg h-64 flex items-center justify-center mb-4">
-							<div class="text-center text-muted-foreground">
+							<!-- <div class="text-center text-muted-foreground">
 								<MapPinIcon class="w-12 h-12 mx-auto mb-2" />
 								<p>Interactive Map</p>
 								<p class="text-sm">Address: 154 Newington Butts, Kennington, London SE11 4RN</p>
-							</div>
+							</div> -->
+							<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d586.1948662439825!2d-0.10431876516512212!3d51.49106374520244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48760499b69c9663%3A0x30571e76b124eec6!2s154%20Newington%20Butts%2C%20London%20SE11%204RN%2C%20UK!5e0!3m2!1sen!2set!4v1763276947490!5m2!1sen!2set" width="600" height="450" style="border:0;"  title="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 						</div>
 						<div class="flex gap-2 justify-center items-center">
-							<Button variant="outline" class="flex-1" target="_blank" href="https://maps.app.goo.gl/pZMYfKQtRBZivCjx8">
+							<Button variant="outline" class="flex-1" target="_blank" href="https://maps.app.goo.gl/ZWrNA9PPqHZwrQfk7">
 								<NavigationIcon class="w-4 h-4 mr-2" />
 								Get Directions
 							</Button>
-							<Button variant="outline" class="flex-1" target="_blank" href="https://maps.app.goo.gl/pZMYfKQtRBZivCjx8">
+							<Button variant="outline" class="flex-1" target="_blank" href="https://maps.app.goo.gl/ZWrNA9PPqHZwrQfk7">
 								<MapPinIcon class="w-4 h-4 mr-2" />
 								View on Map
 							</Button>

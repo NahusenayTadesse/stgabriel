@@ -16,15 +16,15 @@
 				<div class="space-y-2 text-sm">
 					<div class="flex items-center gap-2">
 						<MapPinIcon class="w-4 h-4 text-primary" />
-						<span>123 Ethiopian Way, Camden, London</span>
+						<span>154 Newington Butts, Kennington, London SE11 4RN</span>
 					</div>
 					<div class="flex items-center gap-2">
 						<PhoneIcon class="w-4 h-4 text-primary" />
-						<span>+44 20 7123 4567</span>
+						<span>+44 20 7587 0199</span>
 					</div>
 					<div class="flex items-center gap-2">
 						<MailIcon class="w-4 h-4 text-primary" />
-						<span>info@stgabrielethiopian.co.uk</span>
+						<span>info@stgabrielcafe.co.uk</span>
 					</div>
 				</div>
 			</FooterSection>

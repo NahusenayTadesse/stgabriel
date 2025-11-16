@@ -1,7 +1,6 @@
 
 <script>
- let count = $state(0);
-   import { Button } from "$lib/components/ui/button/index.js";
+
 
 
     import Hero from '$lib/components/Hero.svelte';
@@ -14,8 +13,6 @@
    
     <Hero />
     <IconList />
-    
-    <Testimonial />
-
-<Button onclick={()=>count++}>{count}</Button>
+        <Testimonial />
+ 
 

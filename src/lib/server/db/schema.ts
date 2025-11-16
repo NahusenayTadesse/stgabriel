@@ -1,9 +1,10 @@
-import { mysqlTable, serial, int, varchar, datetime } from 'drizzle-orm/mysql-core';
+import { mysqlTable, int, varchar, datetime, timestamp } from 'drizzle-orm/mysql-core';
 
 export const user = mysqlTable('user', {
 	id: varchar('id', { length: 255 }).primaryKey(),
-	age: int('age'),
 	username: varchar('username', { length: 32 }).notNull().unique(),
+	email: varchar('email', {length: 50}).notNull().unique(),
+
 	passwordHash: varchar('password_hash', { length: 255 }).notNull()
 });
 
@@ -14,6 +15,38 @@ export const session = mysqlTable('session', {
 		.references(() => user.id),
 	expiresAt: datetime('expires_at').notNull()
 });
+
+
+export const bookings = mysqlTable('bookings', {
+   id: int('id').primaryKey().autoincrement(),
+   name: varchar('name', {length: 50}).notNull(),
+   email: varchar('email', {length: 50}).notNull(),
+   partySize: int('party_size').notNull(),
+   reservationTime: datetime('reservation_time').notNull(),
+   phone: varchar('phone', { length: 20 }),
+notes: varchar('notes', { length: 1024 }),
+status: varchar('status', { length: 32 }).notNull().default('pending'),
+createdAt: timestamp('created_at').notNull().defaultNow()
+});
+
+
+export const menu = mysqlTable('menu', {
+	id: int('id').primaryKey().autoincrement(),
+   name: varchar('name', {length: 50}).notNull(), 
+   image: varchar('image', {length: 100}), 
+   categoryId: int('category_id').notNull().references(()=> menuCategory.id, {onDelete: 'set null'}),
+   description: varchar('description', {length: 255}),
+   createdAt: timestamp('created_at').notNull().defaultNow()
+
+
+}) 
+
+export const menuCategory = mysqlTable('category', {
+	 id: int('id').primaryKey().autoincrement(),
+   name: varchar('name', {length: 50}).notNull(), 
+   description: varchar('description', {length: 255}),
+
+})
 
 export type Session = typeof session.$inferSelect;
 

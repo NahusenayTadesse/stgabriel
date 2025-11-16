@@ -30,7 +30,7 @@
         }
     ];
 </script>
-<div class="w-screen bg-primary ">
+<div class="w-full bg-accent">
 <section class="pt-16 lg:w-9/10 justify-self-center lg:my-40 pb-36 my-16 lg:px-0 px-4 w-full flex flex-col gap-4">
     <Title  title="Testimonial" />
 

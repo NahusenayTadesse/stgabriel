@@ -43,11 +43,11 @@
 		<CardContent class="space-y-3">
 			<div class="text-sm">
 				<p class="font-medium">Call us at:</p>
-				<p class="text-muted-foreground">+44 20 7123 4567</p>
+				<p class="text-muted-foreground">+44 20 7587 0199</p>
 			</div>
 			<div class="text-sm">
 				<p class="font-medium">Email us at:</p>
-				<p class="text-muted-foreground">bookings@stgabrielethiopian.co.uk</p>
+				<p class="text-muted-foreground">info@stgabrielcafe.co.uk</p>
 			</div>
 		</CardContent>
 	</Card>
