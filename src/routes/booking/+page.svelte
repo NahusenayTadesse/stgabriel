@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "$lib/components/ui/card";
 	import { Badge } from "$lib/components/ui/badge";
-	import { CalendarIcon, UsersIcon, ClockIcon, CheckIcon } from "@lucide/svelte";
+	import { CalendarIcon, UsersIcon, ClockIcon, CheckIcon, Loader } from "@lucide/svelte";
 		import BookingInfo from "./booking-info.svelte";
 	import HeroSection from "$lib/components/HeroSection.svelte";
 	import { Button } from "$lib/components/ui/button";
@@ -21,7 +21,7 @@ import { buttonVariants } from "$lib/components/ui/button/index.js";
 	let rows = 5
 	let { data } = $props();
 
-	const { form, errors, enhance } = superForm(data.form, {
+	const { form, errors, enhance, delayed } = superForm(data.form, {
 		validators: zod4Client(reservationSchema)
 	});
 
@@ -220,7 +220,16 @@ $effect(()=> {
 		
 
 			<!-- Submit Button -->
-			<Button type="submit" class="w-full" size="lg">Confirm Reservation</Button>
+			<Button type="submit" class="w-full" size="lg">
+				{#if $delayed}
+					<Loader class="animate-spin" /> 
+
+					Confirming Reservation...
+				{:else}
+				
+				Confirm Reservation 
+			 {/if} 
+			</Button>
 		</form>
 	</CardContent>
 </Card>
